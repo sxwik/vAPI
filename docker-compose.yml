@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  vapi:
+    build: .
+    container_name: vapi-gateway
+    restart: always
+    ports:
+      - "8000:8000"
+    volumes:
+      # Map the SQLite database to the host machine for persistence
+      - ./vapi.db:/app/vapi.db
+      # Map the AES vault key
+      - ./.env:/app/.env

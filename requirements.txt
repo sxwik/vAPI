@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy
+cryptography
+python-dotenv
+httpx
+PySide6
