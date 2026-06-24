@@ -21,12 +21,6 @@ vAPI solves this by acting as a secure local gateway between your applications a
 
 ---
 
-## Screenshot
-
-![vAPI Dashboard](docs/dashboard.png)
-
----
-
 ## Architecture
 
 ```mermaid
